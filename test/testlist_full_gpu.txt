@@ -121,6 +121,10 @@ ene_psb5_rhf_631gss	                    #PSB5: RHF energy test: s, p and d basis
 ene_acetone_rhf_321g                    #Acetone: RHF energy test: s and p basis functions
 ene_psb3_blyp_631g	                    #PSB3: DFT energy test: s and p basis functions, BLYP functional
 ene_psb3_blyp_631gss	                #PSB3: DFT energy test: s, p and d basis functions, BLYP functional
+ene_psb3_blyp_631g_sg2                  #PSB3: DFT energy test: BLYP functional, SG-2 grid
+ene_psb3_blyp_631g_sg3                  #PSB3: DFT energy test: BLYP functional, SG-3 grid
+ene_wat_blyp_631g_sg2                   #H2O: DFT energy test: BLYP functional, SG-2 grid
+ene_wat_blyp_631g_sg3                   #H2O: DFT energy test: BLYP functional, SG-3 grid
 ene_psb3_b3lyp_631g	                    #PSB3: DFT energy test: s and p basis functions, native B3LYP functional
 ene_psb3_b3lyp_631gss	                #PSB3: DFT energy test: s, p and d basis functions, native B3LYP functional
 ene_C2H6_b3lyp_def2tzvp                 #C2H6: DFT energy test: s, p, d and f basis functions, native B3LYP functional
